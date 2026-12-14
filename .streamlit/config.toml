@@ -1,0 +1,21 @@
+[theme]
+base = "light"
+primaryColor = "#1B2CC1"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6FB"
+textColor = "#091540"
+
+[theme.sidebar]
+backgroundColor = "#F7F8FC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#091540"
+primaryColor = "#1B2CC1"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
